@@ -76,7 +76,7 @@ public class Ejercicio1 implements ActionListener {
 		btnProcesar.setBounds(320, 7, 89, 23);
 		frmMochila.getContentPane().add(btnProcesar);
 		
-		btnBorrar = new JButton("Borrar");
+		btnBorrar = new JButton("Limpiar");
 		btnBorrar.addActionListener(this);
 		btnBorrar.setBounds(320, 32, 89, 23);
 		frmMochila.getContentPane().add(btnBorrar);
